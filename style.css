@@ -1,4 +1,4 @@
-/* Original Base Styles */
+
 body {
   background-color: lightblue;
   margin: 0;
@@ -44,7 +44,7 @@ nav {
   color: white;
   text-decoration: none;
   font-family: verdana;
-  /* NOTE (Change 1 - Lab 11 Transition): Added smooth color transition for the link hover effect */
+  /* NOTE (Change 1): Added smooth color transition for the link hover effect */
   transition: color 0.3s ease;
 }
 
